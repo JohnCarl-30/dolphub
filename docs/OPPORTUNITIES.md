@@ -57,7 +57,7 @@ Each post page carries a "Report a problem with this post" email link, for broke
 - **Closed posts:** they get `noindex` and leave the sitemap. Their page stays reachable and says "This opportunity has closed", so old shared links still work.
 - **Link preview:** each post gets a generated 1200x630 card with kind, title, organization and closing date. It uses the same design as student cards.
 
-## Backend work (JohnCarl-30)
+## Backend work (dyeyyyccc)
 
 **Status, Oct 17:** steps 1 to 5 are done and tested. The frontend can build against them now. The contract is in [BACKEND.md](./BACKEND.md#opportunities).
 

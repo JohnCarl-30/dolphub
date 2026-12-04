@@ -264,7 +264,7 @@ test.describe("information pages", () => {
     );
     await expect(page.getByRole("link", { name: "private GitHub vulnerability report" })).toHaveAttribute(
       "href",
-      "https://github.com/JohnCarl-30/dolphub/security/advisories/new",
+      "https://github.com/dyeyyyccc/dolphub/security/advisories/new",
     );
   });
 

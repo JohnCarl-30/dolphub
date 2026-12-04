@@ -20,7 +20,7 @@ Never import `lib/server.ts` or `lib/services` from a client component. `lib/ser
 
 ## Dashboard: server actions for the frontend
 
-These are the contract between backend (JohnCarl-30) and frontend (fnzh-i). Backend owns `lib/` and the `actions.ts` files. Frontend owns pages and components under `app/`. Change an action's input or result only in a pull request both people see.
+These are the contract between backend (dyeyyyccc) and frontend (fnzh-i). Backend owns `lib/` and the `actions.ts` files. Frontend owns pages and components under `app/`. Change an action's input or result only in a pull request both people see.
 
 ### Loading the dashboard
 

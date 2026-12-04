@@ -11,7 +11,7 @@ Last updated: 2026-10-21. The decisions behind this plan are in [ARCHITECTURE.md
 | **Success** | 50 profiles with at least one project by mid-December 2026 |
 | **Soft launch** | Saturday 2026-10-24, to about 10 invited classmates |
 | **Public launch** | Saturday 2026-11-07 |
-| **Team** | Backend: JohnCarl-30. Frontend: fnzh-i |
+| **Team** | Backend: dyeyyyccc. Frontend: fnzh-i |
 | **Budget** | Free tiers only |
 
 ## Milestones
@@ -31,7 +31,7 @@ Last updated: 2026-10-21. The decisions behind this plan are in [ARCHITECTURE.md
 
 | Area | Owner | Covers |
 |---|---|---|
-| Backend | JohnCarl-30 | Database, sign-in, upload pipeline, server actions and API routes, page revalidation, preview tag data, admin and moderation logic, MCP servers |
+| Backend | dyeyyyccc | Database, sign-in, upload pipeline, server actions and API routes, page revalidation, preview tag data, admin and moderation logic, MCP servers |
 | Frontend | fnzh-i | Dashboard screens, public page and grid layout, browser image compression, phone testing |
 
 **How the two sides meet.** Backend owns `lib/` and the `actions.ts` files. Frontend owns pages and components under `app/`. Server actions are the contract: each takes a fixed input and returns either success with data or an error with a message and field. They are listed in [BACKEND.md](./BACKEND.md). Work on separate branches, in small pull requests merged into `main` often.

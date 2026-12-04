@@ -6,12 +6,12 @@ What to do when something goes wrong on dolphub.tech. First-time setup is in the
 
 | Service | Used for | Owner | Second owner |
 |---|---|---|---|
-| Vercel | Hosting, deploys, environment variables, nightly cron | JohnCarl-30 | Not yet |
-| Neon | Postgres database | JohnCarl-30 | Not yet |
-| Cloudflare | R2 image storage | JohnCarl-30 | Not yet |
-| Resend | Sign-in emails | JohnCarl-30 | Not yet |
-| dolphub.tech | Domain and DNS | JohnCarl-30 | Not yet |
-| GitHub | Code and CI | JohnCarl-30 | fnzh-i can push and merge |
+| Vercel | Hosting, deploys, environment variables, nightly cron | dyeyyyccc | Not yet |
+| Neon | Postgres database | dyeyyyccc | Not yet |
+| Cloudflare | R2 image storage | dyeyyyccc | Not yet |
+| Resend | Sign-in emails | dyeyyyccc | Not yet |
+| dolphub.tech | Domain and DNS | dyeyyyccc | Not yet |
+| GitHub | Code and CI | dyeyyyccc | fnzh-i can push and merge |
 
 Add fnzh-i as the second owner on each before the public launch. Reports from the "Report this page" link go to the address in `components/support-contacts.tsx`.
 

@@ -143,7 +143,7 @@ export default function PrivacyPage() {
           If you believe you found a vulnerability, do not post it publicly. Use the{" "}
           <a
             className={inlineLink}
-            href="https://github.com/JohnCarl-30/dolphub/security/advisories/new"
+            href="https://github.com/dyeyyyccc/dolphub/security/advisories/new"
           >
             private vulnerability report
           </a>{" "}

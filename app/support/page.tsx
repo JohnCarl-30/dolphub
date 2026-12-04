@@ -80,7 +80,7 @@ export default function SupportPage() {
           Do not open a public issue or test against another student&apos;s data. Submit a{" "}
           <a
             className={inlineLink}
-            href="https://github.com/JohnCarl-30/dolphub/security/advisories/new"
+            href="https://github.com/dyeyyyccc/dolphub/security/advisories/new"
           >
             private GitHub vulnerability report
           </a>{" "}
